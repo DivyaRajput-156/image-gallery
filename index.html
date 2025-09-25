@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <h1>Responsive Image Gallery</h1>
+
+    <!-- Category Filter Buttons -->
+  <div class="filter-buttons">
+    <button onclick="filterImages('all')">ALL</button>
+    
+  </div>
+
+  <!-- Image Effect Filters -->
+  <div class="effect-buttons">
+    <button onclick="applyFilter('none')">Normal</button>
+    <button onclick="applyFilter('grayscale(100%)')">Grayscale</button>
+    <button onclick="applyFilter('sepia(100%)')">Sepia</button>
+    <button onclick="applyFilter('blur(3px)')">Blur</button>
+    <button onclick="applyFilter('contrast(150%)')">High Contrast</button>
+  </div>
+
+
+
+
+    
+    <div class="container">
+        <div class="gallery">
+            <img src="images1.jpg">
+            <img src="images2.jpg">
+            <img src="images3.jpg">
+            <img src="images4.jpg">
+            <img src="images5.jpg">
+            <img src="images6.jpg">
+            <img src="images7.jpg">
+            <img src="images8.jpg">
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <span class="prev">&#10094;</span>
+    <img id="lightbox-img" src="">
+    <span class="next">&#10095;</span>
+  </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
